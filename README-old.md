@@ -8,7 +8,7 @@ I represent myself as a rocket ballon 🚀🎈 and also a conceptor of virtual p
 [![Twitter](https://img.shields.io/badge/Twitter-1D9BF0?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/aecyMV)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discordapp.com/channels/@me/258295794996609024)
 
-Daytime counter before next year **30 day** before **2027** ✨
+Daytime counter before next year **29 day** before **2027** ✨
 
 ## 👨‍🎓 About my knowledge
 
@@ -55,7 +55,7 @@ But for video games, I've had several game servers created by myself from A to Z
 [![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20coffee-FFDD00?style=for-the-badge&logo=Buy%20Me%20A%20Coffee&logoColor=white)](https://www.buymeacoffee.com/aecy)
 
 ## 🎭 REST
-Last update on `Tue Dec 01 2026`
+Last update on `Thu Dec 03 2026`
 
 🤖 This README.md has been updated with wickedness, by Aecy ❤️
 
