@@ -1,4 +1,4 @@
-# Hi 👋, I'm Aecy
+# Hi 🤙, I'm Aecy
 A passionate fullstack developer from **Belgium** 🍻 living in **France** 🥖.
 
 I represent myself as a rocket 🚀 and also a conceptor of virtual product for online games servers.
@@ -8,7 +8,7 @@ I represent myself as a rocket 🚀 and also a conceptor of virtual product for 
 [![Twitter](https://img.shields.io/badge/Twitter-1D9BF0?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/aecyMV)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discordapp.com/channels/@me/258295794996609024)
 
-Daytime counter before next year **16 day** before **2027** ✨
+Daytime counter before next year **15 day** before **2027** ✨
 
 ## 👨‍🎓 About my knowledge
 
